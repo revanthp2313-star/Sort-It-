@@ -1,0 +1,32 @@
+.visualizerContainer {
+  background: var(--surface-color);
+  border-radius: 0.75rem;
+  padding: 2rem;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border-color);
+  flex-grow: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 2px;
+  overflow: hidden;
+}
+
+.bar {
+  background-color: var(--bar-default);
+  border-radius: 4px 4px 0 0;
+  transition: height 0.1s ease-in-out, background-color 0.1s ease;
+  min-width: 1px;
+}
+
+.comparing {
+  background-color: var(--bar-compare);
+}
+
+.swapping {
+  background-color: var(--bar-swap);
+}
+
+.sorted {
+  background-color: var(--bar-sorted);
+}
