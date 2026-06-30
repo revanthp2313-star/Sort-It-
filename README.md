@@ -26,8 +26,3 @@ To run this project locally:
 4. Run `npm run dev` to start the Vite development server.
 5. Open the provided `localhost` link in your browser.
 
-## Built With
-
-- React (Hooks)
-- Vite
-- Vanilla CSS (CSS Modules)
